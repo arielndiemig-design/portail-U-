@@ -1,0 +1,6 @@
+# Git Ignore Configuration pour Suivi Civil BUNEC
+# Ne pas ignorer la base SQLite ni les configurations Vercel
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
